@@ -11,9 +11,21 @@ To write a **NumPy** program that deletes the second column from a given 2D arra
 5. **Display Result**: Print the updated array with the replaced column.
 
 ## 🧾 Program
-
-Add code here
-
+```
+import numpy as np
+x = np.array([10, 20, 30, 40, 50]) 
+y = np.array([15, 20, 25, 35, 60])
+greater_than = x > y 
+equal_to = x == y
+condition = x >= y 
+indices = np.where(condition)
+print("x:", x) 
+print("y:", y) 
+print("x >= y condition:", condition) 
+print("Indices where x >= y:", indices[0])
+```
 ## Output
+<img width="540" height="172" alt="image" src="https://github.com/user-attachments/assets/86879bbf-37d5-46b0-b1eb-83e07fb12017" />
 
 ## Result
+Hence the program is executed successfully!
